@@ -1,0 +1,24 @@
+// Máximo de tres números con if/else anidados y una función de 3 parámetros
+func int max3(int a, int b, int c) {
+    if (a >= b) {
+        if (a >= c) {
+            return a;
+        } else {
+            return c;
+        }
+    } else if (b >= c) {
+        return b;
+    } else {
+        return c;
+    }
+}
+
+func bool en_rango(int x, int lo, int hi) {
+    return x >= lo && x <= hi;
+}
+
+print(max3(3, 9, 4));
+print(max3(10, 2, 7));
+print(max3(1, 2, 30));
+print(en_rango(5, 1, 10));
+print(en_rango(11, 1, 10) || !en_rango(0, 1, 10));

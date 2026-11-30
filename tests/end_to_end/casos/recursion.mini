@@ -1,0 +1,19 @@
+// Recursión profunda (200 niveles) y mutua por llamada adelantada
+func int suma_hasta(int n) {
+    if (n == 0) {
+        return 0;
+    }
+    return n + suma_hasta(n - 1);
+}
+func bool es_par(int n) {
+    if (n == 0) { return true; }
+    return es_impar(n - 1);
+}
+func bool es_impar(int n) {
+    if (n == 0) { return false; }
+    return es_par(n - 1);
+}
+print(suma_hasta(200));
+print(es_par(10));
+print(es_impar(7));
+print(es_par(3));

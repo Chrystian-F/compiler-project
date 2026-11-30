@@ -1,0 +1,32 @@
+// Números primos menores que 50 (ciclos anidados, módulo y cortocircuito)
+func bool es_primo(int n) {
+    if (n < 2) {
+        return false;
+    }
+    int d = 2;
+    while (d * d <= n) {
+        if (n % d == 0) {
+            return false;
+        }
+        d = d + 1;
+    }
+    return true;
+}
+
+int n = 2;
+int cuenta = 0;
+while (n < 50) {
+    if (es_primo(n)) {
+        print(n);
+        cuenta = cuenta + 1;
+    }
+    n = n + 1;
+}
+print(cuenta);
+// el divisor nunca se evalúa si el lado izquierdo ya decide (cortocircuito)
+int cero = 0;
+if (cero != 0 && 10 / cero > 1) {
+    print(-1);
+} else {
+    print(0);
+}

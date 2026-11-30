@@ -1,0 +1,22 @@
+// Ámbitos: sombreado en bloques, globales modificadas por una función y void
+int contador = 0;
+int x = 1;
+
+func void incrementa(int veces) {
+    int i = 0;
+    while (i < veces) {
+        contador = contador + 1;
+        i = i + 1;
+    }
+}
+
+{
+    int x = 100;      // sombrea a la x global sólo dentro del bloque
+    print(x);
+}
+print(x);
+incrementa(3);
+incrementa(4);
+print(contador);
+int y = 2 * 3 + 4 - 0;    // plegado de constantes: 10
+print(y);

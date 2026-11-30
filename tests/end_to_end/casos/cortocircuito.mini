@@ -1,0 +1,11 @@
+// La función marca() imprime; el cortocircuito decide si se llama
+func bool marca(int id, bool v) {
+    print(id);
+    return v;
+}
+if (marca(1, false) && marca(2, true)) { print(100); }
+if (marca(3, true) || marca(4, true)) { print(200); }
+bool r = marca(5, true) && marca(6, false);
+print(r);
+bool s = !marca(7, false) || marca(8, true);
+print(s);

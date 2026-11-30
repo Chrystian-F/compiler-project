@@ -1,0 +1,28 @@
+// Fibonacci recursivo e iterativo; ambos deben coincidir
+func int fib(int n) {
+    if (n < 2) {
+        return n;
+    }
+    return fib(n - 1) + fib(n - 2);
+}
+
+func int fib_iter(int n) {
+    int a = 0;
+    int b = 1;
+    int i = 0;
+    while (i < n) {
+        int sig = a + b;
+        a = b;
+        b = sig;
+        i = i + 1;
+    }
+    return a;
+}
+
+int k = 0;
+while (k <= 10) {
+    print(fib(k));
+    k = k + 1;
+}
+print(fib_iter(30));
+print(fib(15) == fib_iter(15));
