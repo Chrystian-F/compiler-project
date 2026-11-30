@@ -1,0 +1,9 @@
+Ámbito            Nivel  Nombre    Categoría  Tipo          Nombre IR  Línea
+----------------------------------------------------------------------------
+global            0      fact_rec  func       (int) -> int  fact_rec   2
+global            0      n         var        int           n_1        9
+global            0      acc       var        int           acc        10
+global            0      i         var        int           i          11
+global            0      ok        var        bool          ok         18
+global            0      k         var        int           k          20
+función fact_rec  1      n         param      int           n          2

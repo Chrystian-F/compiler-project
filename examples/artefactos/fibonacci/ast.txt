@@ -1,0 +1,70 @@
+Program
+├── FuncDecl int fib(int n)
+│   └── Block
+│       ├── If
+│       │   ├── cond: Binary < : bool
+│       │   │   ├── Var n : int
+│       │   │   └── Int 2 : int
+│       │   └── then: Block
+│       │       └── Return
+│       │           └── Var n : int
+│       └── Return
+│           └── Binary + : int
+│               ├── Call fib : int
+│               │   └── arg0: Binary - : int
+│               │       ├── Var n : int
+│               │       └── Int 1 : int
+│               └── Call fib : int
+│                   └── arg0: Binary - : int
+│                       ├── Var n : int
+│                       └── Int 2 : int
+├── FuncDecl int fib_iter(int n)
+│   └── Block
+│       ├── VarDecl int a
+│       │   └── init: Int 0 : int
+│       ├── VarDecl int b
+│       │   └── init: Int 1 : int
+│       ├── VarDecl int i
+│       │   └── init: Int 0 : int
+│       ├── While
+│       │   ├── cond: Binary < : bool
+│       │   │   ├── Var i : int
+│       │   │   └── Var n : int
+│       │   └── body: Block
+│       │       ├── VarDecl int sig
+│       │       │   └── init: Binary + : int
+│       │       │       ├── Var a : int
+│       │       │       └── Var b : int
+│       │       ├── Assign a
+│       │       │   └── Var b : int
+│       │       ├── Assign b
+│       │       │   └── Var sig : int
+│       │       └── Assign i
+│       │           └── Binary + : int
+│       │               ├── Var i : int
+│       │               └── Int 1 : int
+│       └── Return
+│           └── Var a : int
+├── VarDecl int k
+│   └── init: Int 0 : int
+├── While
+│   ├── cond: Binary <= : bool
+│   │   ├── Var k : int
+│   │   └── Int 10 : int
+│   └── body: Block
+│       ├── Print
+│       │   └── Call fib : int
+│       │       └── arg0: Var k : int
+│       └── Assign k
+│           └── Binary + : int
+│               ├── Var k : int
+│               └── Int 1 : int
+├── Print
+│   └── Call fib_iter : int
+│       └── arg0: Int 30 : int
+└── Print
+    └── Binary == : bool
+        ├── Call fib : int
+        │   └── arg0: Int 15 : int
+        └── Call fib_iter : int
+            └── arg0: Int 15 : int

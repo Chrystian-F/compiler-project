@@ -1,0 +1,153 @@
+KW_FUNC       lexema='func'                     linea=2 col=1
+KW_INT        lexema='int'                      linea=2 col=6
+ID            lexema='max3'                     linea=2 col=10
+LPAREN        lexema='('                        linea=2 col=14
+KW_INT        lexema='int'                      linea=2 col=15
+ID            lexema='a'                        linea=2 col=19
+COMMA         lexema=','                        linea=2 col=20
+KW_INT        lexema='int'                      linea=2 col=22
+ID            lexema='b'                        linea=2 col=26
+COMMA         lexema=','                        linea=2 col=27
+KW_INT        lexema='int'                      linea=2 col=29
+ID            lexema='c'                        linea=2 col=33
+RPAREN        lexema=')'                        linea=2 col=34
+LBRACE        lexema='{'                        linea=2 col=36
+KW_IF         lexema='if'                       linea=3 col=5
+LPAREN        lexema='('                        linea=3 col=8
+ID            lexema='a'                        linea=3 col=9
+GE            lexema='>='                       linea=3 col=11
+ID            lexema='b'                        linea=3 col=14
+RPAREN        lexema=')'                        linea=3 col=15
+LBRACE        lexema='{'                        linea=3 col=17
+KW_IF         lexema='if'                       linea=4 col=9
+LPAREN        lexema='('                        linea=4 col=12
+ID            lexema='a'                        linea=4 col=13
+GE            lexema='>='                       linea=4 col=15
+ID            lexema='c'                        linea=4 col=18
+RPAREN        lexema=')'                        linea=4 col=19
+LBRACE        lexema='{'                        linea=4 col=21
+KW_RETURN     lexema='return'                   linea=5 col=13
+ID            lexema='a'                        linea=5 col=20
+SEMICOLON     lexema=';'                        linea=5 col=21
+RBRACE        lexema='}'                        linea=6 col=9
+KW_ELSE       lexema='else'                     linea=6 col=11
+LBRACE        lexema='{'                        linea=6 col=16
+KW_RETURN     lexema='return'                   linea=7 col=13
+ID            lexema='c'                        linea=7 col=20
+SEMICOLON     lexema=';'                        linea=7 col=21
+RBRACE        lexema='}'                        linea=8 col=9
+RBRACE        lexema='}'                        linea=9 col=5
+KW_ELSE       lexema='else'                     linea=9 col=7
+KW_IF         lexema='if'                       linea=9 col=12
+LPAREN        lexema='('                        linea=9 col=15
+ID            lexema='b'                        linea=9 col=16
+GE            lexema='>='                       linea=9 col=18
+ID            lexema='c'                        linea=9 col=21
+RPAREN        lexema=')'                        linea=9 col=22
+LBRACE        lexema='{'                        linea=9 col=24
+KW_RETURN     lexema='return'                   linea=10 col=9
+ID            lexema='b'                        linea=10 col=16
+SEMICOLON     lexema=';'                        linea=10 col=17
+RBRACE        lexema='}'                        linea=11 col=5
+KW_ELSE       lexema='else'                     linea=11 col=7
+LBRACE        lexema='{'                        linea=11 col=12
+KW_RETURN     lexema='return'                   linea=12 col=9
+ID            lexema='c'                        linea=12 col=16
+SEMICOLON     lexema=';'                        linea=12 col=17
+RBRACE        lexema='}'                        linea=13 col=5
+RBRACE        lexema='}'                        linea=14 col=1
+KW_FUNC       lexema='func'                     linea=16 col=1
+KW_BOOL       lexema='bool'                     linea=16 col=6
+ID            lexema='en_rango'                 linea=16 col=11
+LPAREN        lexema='('                        linea=16 col=19
+KW_INT        lexema='int'                      linea=16 col=20
+ID            lexema='x'                        linea=16 col=24
+COMMA         lexema=','                        linea=16 col=25
+KW_INT        lexema='int'                      linea=16 col=27
+ID            lexema='lo'                       linea=16 col=31
+COMMA         lexema=','                        linea=16 col=33
+KW_INT        lexema='int'                      linea=16 col=35
+ID            lexema='hi'                       linea=16 col=39
+RPAREN        lexema=')'                        linea=16 col=41
+LBRACE        lexema='{'                        linea=16 col=43
+KW_RETURN     lexema='return'                   linea=17 col=5
+ID            lexema='x'                        linea=17 col=12
+GE            lexema='>='                       linea=17 col=14
+ID            lexema='lo'                       linea=17 col=17
+AND           lexema='&&'                       linea=17 col=20
+ID            lexema='x'                        linea=17 col=23
+LE            lexema='<='                       linea=17 col=25
+ID            lexema='hi'                       linea=17 col=28
+SEMICOLON     lexema=';'                        linea=17 col=30
+RBRACE        lexema='}'                        linea=18 col=1
+KW_PRINT      lexema='print'                    linea=20 col=1
+LPAREN        lexema='('                        linea=20 col=6
+ID            lexema='max3'                     linea=20 col=7
+LPAREN        lexema='('                        linea=20 col=11
+INT_LITERAL   lexema='3'        valor=3         linea=20 col=12
+COMMA         lexema=','                        linea=20 col=13
+INT_LITERAL   lexema='9'        valor=9         linea=20 col=15
+COMMA         lexema=','                        linea=20 col=16
+INT_LITERAL   lexema='4'        valor=4         linea=20 col=18
+RPAREN        lexema=')'                        linea=20 col=19
+RPAREN        lexema=')'                        linea=20 col=20
+SEMICOLON     lexema=';'                        linea=20 col=21
+KW_PRINT      lexema='print'                    linea=21 col=1
+LPAREN        lexema='('                        linea=21 col=6
+ID            lexema='max3'                     linea=21 col=7
+LPAREN        lexema='('                        linea=21 col=11
+INT_LITERAL   lexema='10'       valor=10        linea=21 col=12
+COMMA         lexema=','                        linea=21 col=14
+INT_LITERAL   lexema='2'        valor=2         linea=21 col=16
+COMMA         lexema=','                        linea=21 col=17
+INT_LITERAL   lexema='7'        valor=7         linea=21 col=19
+RPAREN        lexema=')'                        linea=21 col=20
+RPAREN        lexema=')'                        linea=21 col=21
+SEMICOLON     lexema=';'                        linea=21 col=22
+KW_PRINT      lexema='print'                    linea=22 col=1
+LPAREN        lexema='('                        linea=22 col=6
+ID            lexema='max3'                     linea=22 col=7
+LPAREN        lexema='('                        linea=22 col=11
+INT_LITERAL   lexema='1'        valor=1         linea=22 col=12
+COMMA         lexema=','                        linea=22 col=13
+INT_LITERAL   lexema='2'        valor=2         linea=22 col=15
+COMMA         lexema=','                        linea=22 col=16
+INT_LITERAL   lexema='30'       valor=30        linea=22 col=18
+RPAREN        lexema=')'                        linea=22 col=20
+RPAREN        lexema=')'                        linea=22 col=21
+SEMICOLON     lexema=';'                        linea=22 col=22
+KW_PRINT      lexema='print'                    linea=23 col=1
+LPAREN        lexema='('                        linea=23 col=6
+ID            lexema='en_rango'                 linea=23 col=7
+LPAREN        lexema='('                        linea=23 col=15
+INT_LITERAL   lexema='5'        valor=5         linea=23 col=16
+COMMA         lexema=','                        linea=23 col=17
+INT_LITERAL   lexema='1'        valor=1         linea=23 col=19
+COMMA         lexema=','                        linea=23 col=20
+INT_LITERAL   lexema='10'       valor=10        linea=23 col=22
+RPAREN        lexema=')'                        linea=23 col=24
+RPAREN        lexema=')'                        linea=23 col=25
+SEMICOLON     lexema=';'                        linea=23 col=26
+KW_PRINT      lexema='print'                    linea=24 col=1
+LPAREN        lexema='('                        linea=24 col=6
+ID            lexema='en_rango'                 linea=24 col=7
+LPAREN        lexema='('                        linea=24 col=15
+INT_LITERAL   lexema='11'       valor=11        linea=24 col=16
+COMMA         lexema=','                        linea=24 col=18
+INT_LITERAL   lexema='1'        valor=1         linea=24 col=20
+COMMA         lexema=','                        linea=24 col=21
+INT_LITERAL   lexema='10'       valor=10        linea=24 col=23
+RPAREN        lexema=')'                        linea=24 col=25
+OR            lexema='||'                       linea=24 col=27
+NOT           lexema='!'                        linea=24 col=30
+ID            lexema='en_rango'                 linea=24 col=31
+LPAREN        lexema='('                        linea=24 col=39
+INT_LITERAL   lexema='0'        valor=0         linea=24 col=40
+COMMA         lexema=','                        linea=24 col=41
+INT_LITERAL   lexema='1'        valor=1         linea=24 col=43
+COMMA         lexema=','                        linea=24 col=44
+INT_LITERAL   lexema='10'       valor=10        linea=24 col=46
+RPAREN        lexema=')'                        linea=24 col=48
+RPAREN        lexema=')'                        linea=24 col=49
+SEMICOLON     lexema=';'                        linea=24 col=50
+EOF           lexema=''                         linea=25 col=1

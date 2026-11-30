@@ -1,0 +1,4 @@
+// Error de ejecución: división entre cero (no se detecta al compilar)
+int a = 10;
+int b = 0;
+print(a / b);

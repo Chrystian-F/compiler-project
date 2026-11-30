@@ -1,0 +1,55 @@
+globals: n_1:int, acc:int, i:int, ok:bool, k:int
+
+func main()
+    n_1 = 5
+    acc = 1
+    i = 1
+L2:
+    t1 = i <= n_1
+    ifFalse t1 goto L3
+    t2 = acc * i
+    acc = t2
+    t3 = i + 1
+    i = t3
+    goto L2
+L3:
+    print acc
+    param 6
+    t4 = call fact_rec, 1
+    print t4
+    param 5
+    t6 = call fact_rec, 1
+    t7 = acc == t6
+    t5 = t7
+    ifFalse t7 goto L4
+    t8 = n_1 < 0
+    t9 = !t8
+    t5 = t9
+L4:
+    ok = t5
+    print t5
+    k = 10
+    print 2
+    print -3
+    print -1
+endfunc
+
+func fact_rec(n)
+    t1 = n <= 1
+    ifFalse t1 goto L1
+    return 1
+L1:
+    t2 = n - 1
+    param t2
+    t3 = call fact_rec, 1
+    t4 = n * t3
+    return t4
+endfunc
+
+Instrucciones antes: 48   después: 36   eliminadas: 12   iteraciones: 8
+  propagación   13 cambio(s)
+  plegado       10 cambio(s)
+  inalcanzable  3 cambio(s)
+  saltos        1 cambio(s)
+  temporales    8 cambio(s)
+  etiquetas     2 cambio(s)

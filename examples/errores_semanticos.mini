@@ -1,0 +1,15 @@
+func int f(int a, bool b) { if (b) { return a; } }
+func void g() { return 5; }
+int x = true;
+bool y = 1 + 2;
+x = w;
+int x;
+if (x) { print(x); }
+print(f(1));
+print(f(true, 2));
+print(g());
+h(3);
+return 1;
+x = f;
+y = !x;
+print(x < y);

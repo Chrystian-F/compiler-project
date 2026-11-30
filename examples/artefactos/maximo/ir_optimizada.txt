@@ -1,0 +1,70 @@
+func main()
+    param 3
+    param 9
+    param 4
+    t1 = call max3, 3
+    print t1
+    param 10
+    param 2
+    param 7
+    t2 = call max3, 3
+    print t2
+    param 1
+    param 2
+    param 30
+    t3 = call max3, 3
+    print t3
+    param 5
+    param 1
+    param 10
+    t4 = call en_rango, 3
+    print t4
+    param 11
+    param 1
+    param 10
+    t6 = call en_rango, 3
+    t5 = t6
+    ifTrue t6 goto L8
+    param 0
+    param 1
+    param 10
+    t7 = call en_rango, 3
+    t8 = !t7
+    t5 = t8
+L8:
+    print t5
+endfunc
+
+func max3(a, b, c)
+    t1 = a >= b
+    ifFalse t1 goto L1
+    t2 = a >= c
+    ifFalse t2 goto L2
+    return a
+L2:
+    return c
+L1:
+    t3 = b >= c
+    ifFalse t3 goto L5
+    return b
+L5:
+    return c
+endfunc
+
+func en_rango(x, lo, hi)
+    t2 = x >= lo
+    t1 = t2
+    ifFalse t2 goto L7
+    t3 = x <= hi
+    t1 = t3
+L7:
+    return t1
+endfunc
+
+Instrucciones antes: 52   después: 49   eliminadas: 3   iteraciones: 6
+  propagación   2 cambio(s)
+  plegado       0 cambio(s)
+  inalcanzable  6 cambio(s)
+  saltos        0 cambio(s)
+  temporales    0 cambio(s)
+  etiquetas     0 cambio(s)

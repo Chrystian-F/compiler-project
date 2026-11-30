@@ -1,0 +1,18 @@
+digraph fases {
+  rankdir=TB; nodesep=0.5; ranksep=0.35;
+  node [shape=box, style="rounded,filled", fillcolor="#eef3fb", fontname="DejaVu Sans", fontsize=11];
+  edge [fontname="DejaVu Sans", fontsize=9];
+  src [label="programa\n.mini", shape=note, fillcolor="#ffffff"];
+  subgraph cluster_front { label="front-end"; fontname="DejaVu Sans"; style=dashed;
+    lex [label="Analizador léxico\nlexer/"]; par [label="Analizador sintáctico\nparser/"]; sem [label="Analizador semántico\nsemantic/"]; }
+  subgraph cluster_middle { label="middle-end"; fontname="DejaVu Sans"; style=dashed;
+    ir [label="Generador de IR\nir/"]; opt [label="Optimizador\noptimizer/"]; }
+  subgraph cluster_back { label="back-end"; fontname="DejaVu Sans"; style=dashed;
+    cg [label="Generador de código\nbackend/codegen.py"]; vm [label="Máquina virtual MLVM\nbackend/vm.py"]; }
+  out [label="salida", shape=note, fillcolor="#ffffff"];
+  src -> lex; lex -> par [label="tokens"]; par -> sem [label="AST"];
+  sem -> ir [label="AST anotado\n+ tabla de símbolos"]; ir -> opt [label="código de\ntres direcciones"];
+  opt -> cg [label="IR optimizada"]; cg -> vm [label=".asm"]; vm -> out;
+  diag [label="DiagnosticBag\n(errores de todas las fases)", shape=box, style="dashed", fillcolor="#ffffff"];
+  lex -> diag [style=dotted, arrowhead=none]; par -> diag [style=dotted, arrowhead=none]; sem -> diag [style=dotted, arrowhead=none];
+}

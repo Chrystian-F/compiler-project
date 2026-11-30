@@ -1,0 +1,55 @@
+main:
+    #  op      arg1      arg2      resultado
+    0  =       0         -         k
+    1  label   -         -         L4
+    2  <=      k         10        t1
+    3  iffalse t1        -         L5
+    4  param   k         -         -
+    5  call    fib       1         t2
+    6  print   t2        -         -
+    7  +       k         1         t3
+    8  =       t3        -         k
+    9  goto    -         -         L4
+   10  label   -         -         L5
+   11  param   30        -         -
+   12  call    fib_iter  1         t4
+   13  print   t4        -         -
+   14  param   15        -         -
+   15  call    fib       1         t5
+   16  param   15        -         -
+   17  call    fib_iter  1         t6
+   18  ==      t5        t6        t7
+   19  print   t7        -         -
+
+fib:
+    #  op      arg1      arg2      resultado
+    0  <       n         2         t1
+    1  iffalse t1        -         L1
+    2  return  n         -         -
+    3  label   -         -         L1
+    4  -       n         1         t2
+    5  param   t2        -         -
+    6  call    fib       1         t3
+    7  -       n         2         t4
+    8  param   t4        -         -
+    9  call    fib       1         t5
+   10  +       t3        t5        t6
+   11  return  t6        -         -
+
+fib_iter:
+    #  op      arg1      arg2      resultado
+    0  =       0         -         a
+    1  =       1         -         b
+    2  =       0         -         i
+    3  label   -         -         L2
+    4  <       i         n         t1
+    5  iffalse t1        -         L3
+    6  +       a         b         t2
+    7  =       t2        -         sig
+    8  =       b         -         a
+    9  =       sig       -         b
+   10  +       i         1         t3
+   11  =       t3        -         i
+   12  goto    -         -         L2
+   13  label   -         -         L3
+   14  return  a         -         -

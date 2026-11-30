@@ -1,0 +1,11 @@
+Ámbito            Nivel  Nombre    Categoría  Tipo          Nombre IR  Línea
+----------------------------------------------------------------------------
+global            0      fib       func       (int) -> int  fib        2
+global            0      fib_iter  func       (int) -> int  fib_iter   9
+global            0      k         var        int           k          22
+función fib       1      n         param      int           n          2
+función fib_iter  1      n         param      int           n          9
+función fib_iter  1      a         var        int           a          10
+función fib_iter  1      b         var        int           b          11
+función fib_iter  1      i         var        int           i          12
+bloque#2          2      sig       var        int           sig        14

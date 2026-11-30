@@ -1,0 +1,10 @@
+Ámbito            Nivel  Nombre    Categoría  Tipo                     Nombre IR  Línea
+---------------------------------------------------------------------------------------
+global            0      max3      func       (int, int, int) -> int   max3       2
+global            0      en_rango  func       (int, int, int) -> bool  en_rango   16
+función max3      1      a         param      int                      a          2
+función max3      1      b         param      int                      b          2
+función max3      1      c         param      int                      c          2
+función en_rango  1      x         param      int                      x          16
+función en_rango  1      lo        param      int                      lo         16
+función en_rango  1      hi        param      int                      hi         16

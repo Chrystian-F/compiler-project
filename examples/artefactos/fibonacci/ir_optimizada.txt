@@ -1,0 +1,65 @@
+globals: k:int
+
+func main()
+    k = 0
+L4:
+    t1 = k <= 10
+    ifFalse t1 goto L5
+    param k
+    t2 = call fib, 1
+    print t2
+    t3 = k + 1
+    k = t3
+    goto L4
+L5:
+    param 30
+    t4 = call fib_iter, 1
+    print t4
+    param 15
+    t5 = call fib, 1
+    param 15
+    t6 = call fib_iter, 1
+    t7 = t5 == t6
+    print t7
+endfunc
+
+func fib(n)
+    t1 = n < 2
+    ifFalse t1 goto L1
+    return n
+L1:
+    t2 = n - 1
+    param t2
+    t3 = call fib, 1
+    t4 = n - 2
+    param t4
+    t5 = call fib, 1
+    t6 = t3 + t5
+    return t6
+endfunc
+
+func fib_iter(n)
+    a = 0
+    b = 1
+    i = 0
+L2:
+    t1 = i < n
+    ifFalse t1 goto L3
+    t2 = a + b
+    sig = t2
+    a = b
+    b = t2
+    t3 = i + 1
+    i = t3
+    goto L2
+L3:
+    return a
+endfunc
+
+Instrucciones antes: 42   después: 42   eliminadas: 0   iteraciones: 4
+  propagación   1 cambio(s)
+  plegado       0 cambio(s)
+  inalcanzable  0 cambio(s)
+  saltos        0 cambio(s)
+  temporales    0 cambio(s)
+  etiquetas     0 cambio(s)

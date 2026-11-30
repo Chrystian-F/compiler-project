@@ -1,0 +1,83 @@
+Program
+├── FuncDecl int fact_rec(int n)
+│   └── Block
+│       ├── If
+│       │   ├── cond: Binary <= : bool
+│       │   │   ├── Var n : int
+│       │   │   └── Int 1 : int
+│       │   └── then: Block
+│       │       └── Return
+│       │           └── Int 1 : int
+│       └── Return
+│           └── Binary * : int
+│               ├── Var n : int
+│               └── Call fact_rec : int
+│                   └── arg0: Binary - : int
+│                       ├── Var n : int
+│                       └── Int 1 : int
+├── VarDecl int n
+│   └── init: Int 5 : int
+├── VarDecl int acc
+│   └── init: Int 1 : int
+├── VarDecl int i
+│   └── init: Int 1 : int
+├── While
+│   ├── cond: Binary <= : bool
+│   │   ├── Var i : int
+│   │   └── Var n : int
+│   └── body: Block
+│       ├── Assign acc
+│       │   └── Binary * : int
+│       │       ├── Var acc : int
+│       │       └── Var i : int
+│       └── Assign i
+│           └── Binary + : int
+│               ├── Var i : int
+│               └── Int 1 : int
+├── Print
+│   └── Var acc : int
+├── Print
+│   └── Call fact_rec : int
+│       └── arg0: Int 6 : int
+├── VarDecl bool ok
+│   └── init: Binary && : bool
+│       ├── Binary == : bool
+│       │   ├── Var acc : int
+│       │   └── Call fact_rec : int
+│       │       └── arg0: Int 5 : int
+│       └── Unary ! : bool
+│           └── Binary < : bool
+│               ├── Var n : int
+│               └── Int 0 : int
+├── Print
+│   └── Var ok : bool
+├── VarDecl int k
+│   └── init: Binary + : int
+│       ├── Binary * : int
+│       │   ├── Int 2 : int
+│       │   └── Int 3 : int
+│       └── Int 4 : int
+├── If
+│   ├── cond: Binary || : bool
+│   │   ├── Binary > : bool
+│   │   │   ├── Var k : int
+│   │   │   └── Int 100 : int
+│   │   └── Bool false : bool
+│   ├── then: Block
+│   │   └── Print
+│   │       └── Int 0 : int
+│   └── else: Block
+│       └── Print
+│           └── Binary % : int
+│               ├── Var k : int
+│               └── Int 4 : int
+├── Print
+│   └── Binary / : int
+│       ├── Unary - : int
+│       │   └── Int 7 : int
+│       └── Int 2 : int
+└── Print
+    └── Binary % : int
+        ├── Unary - : int
+        │   └── Int 7 : int
+        └── Int 2 : int
